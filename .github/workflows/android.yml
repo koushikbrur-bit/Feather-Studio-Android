@@ -26,9 +26,10 @@ jobs:
       - name: Create the Android project
         run: npx cap add android
 
-      - name: Make the app icons (skipped if it fails)
-        continue-on-error: true
-        run: npx capacitor-assets generate --android
+      - name: Put the Feather Studio logo on the app icon
+        run: |
+          pip install pillow
+          python3 make-icons.py
 
       - name: Copy the website into the app
         run: npx cap sync android
