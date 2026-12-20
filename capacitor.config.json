@@ -1,0 +1,7 @@
+{
+  "appId": "com.blackfeather.featherstudio",
+  "appName": "Feather Studio",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
